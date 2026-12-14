@@ -1,0 +1,5 @@
+order_id,customer_id,amount,order_date,channel
+1001,C001,49.99,2025-01-03,web
+1002,C002,125.00,2025-01-05,store
+1003,C001,19.50,2025-02-11,web
+1004,C003,75.25,2025-02-18,store
